@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+    <div class="loader-circle"></div>
+    <h2>Loading...</h2>
+</div>
+
+<!-- BACKGROUND PARTICLES -->
+<div class="particles"></div>
+
+<!-- NAVBAR -->
+<nav>
+    <h1 class="logo">Portfolio</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#instructor">Instructor</a></li>
+        <li><a href="#members">Members</a></li>
+    </ul>
+    <button id="darkModeBtn">🌙</button>
+</nav>
+
+<!-- HOME HERO -->
+<section id="home" class="hero">
+    <h1 class="title glow-text">UNIVERSITY OF EASTERN PANGASINAN</h1>
+    <p class="subtitle fade-in">Group Portfolio Website</p>
+    <p>Our group is a motivated and united team that works together with dedication and creativity. Each member brings ideas, allowing us to collaborate effectively and produce high-quality outputs. We value communication, respect, and teamwork, which help us overcome challenges and stay organized throughout every project. Even when tasks become difficult, we support and encourage one another, making the work easier and more enjoyable. With our combined efforts, we aim to create meaningful work and showcase the strength of our teamwork.</p>
+</section>
+
+<!-- INSTRUCTOR -->
+<section id="instructor" class="instructor-section section">
+    <h2 class="section-title">Instructor</h2>
+    <div class="profile-card glass" onclick="location.href='instructor.html'">
+        <img src="INSTRUCTOR PIC.jpg" alt="">
+        <h3>JESSABELLE FLORENDO ABALOS</h3>
+    </div>
+</section>
+
+<!-- MEMBERS -->
+<section id="members" class="members-section section">
+    <h2 class="section-title">Group Members</h2>
+
+    <div class="members-grid">
+
+        <div class="profile-card glass hover-3d" onclick="location.href='member1.html'">
+            <img src="bblyn.png" alt="">
+            <h3>BABYLYN F. LOMIBAO</h3>
+        </div>
+
+        <div class="profile-card glass hover-3d" onclick="location.href='member2.html'">
+            <img src="ash.jpg" alt="">
+            <h3>ASHLEY JANE B. CASANOVA</h3>
+        </div>
+
+        <div class="profile-card glass hover-3d" onclick="location.href='member3.html'">
+            <img src="NICKA.jpg" alt="">
+            <h3>JESANIELL C. MADRIDANO</h3>
+        </div>
+
+        <div class="profile-card glass hover-3d" onclick="location.href='member4.html'">
+            <img src="HARDEY.jpg" alt="">
+            <h3>HARDEY E. ESPIRITU</h3>
+        </div>
+
+        <div class="profile-card glass hover-3d" onclick="location.href='member5.html'">
+            <img src="JP.jpg" alt="">
+            <h3>JOHN PAUL S. BACERRA</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p> 2025 UEP Group Portfolio | Created by BSIT Students</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

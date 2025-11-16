@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Profile</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --brown: #b47b44;
+            --brown-glow: #d8a878;
+            --dark-brown: #6a482d;
+            --light-brown: #f1d3b0;
+            --bg-light: #f7f1e8;
+            --bg-dark: #1b1b1b;
+            --glass: rgba(255, 255, 255, 0.15);
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: var(--bg-light);
+            overflow-x: hidden;
+            transition: 0.4s;
+        }
+
+        body.dark {
+            background: var(--bg-dark);
+            color: white;
+        }
+
+        /* BACKGROUND FLOATING PARTICLES */
+        .particle {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: var(--brown);
+            border-radius: 50%;
+            opacity: 0.7;
+            filter: blur(2px);
+            animation: float 6s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) translateX(0); }
+            100% { transform: translateY(-200px) translateX(50px); opacity: 0; }
+        }
+
+        /* GLASS CONTENT CARD */
+        .container {
+            max-width: 850px;
+            margin: 100px auto;
+            padding: 40px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 2px solid rgba(255,255,255,0.3);
+            box-shadow: 0 0 30px rgba(0,0,0,0.2),
+                        0 0 30px var(--brown-glow);
+            text-align: center;
+            animation: popUp 1s ease-in-out, floaty 5s infinite alternate ease-in-out;
+        }
+
+        @keyframes popUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes floaty {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-12px); }
+        }
+
+        /* PROFILE IMAGE */
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--brown);
+            box-shadow: 0 0 25px var(--brown-glow), 0 0 60px var(--brown);
+            animation: glowPulse 3s infinite ease-in-out;
+        }
+
+        @keyframes glowPulse {
+            0% { box-shadow: 0 0 20px var(--brown), 0 0 40px var(--brown-glow); }
+            100% { box-shadow: 0 0 30px var(--brown-glow), 0 0 70px var(--brown); }
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 34px;
+            color: var(--brown);
+            text-shadow: 0 0 12px var(--brown-glow);
+        }
+
+        p {
+            font-size: 17px;
+            width: 85%;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* SOCIALS */
+        .socials {
+            margin-top: 25px;
+        }
+
+        .socials a {
+            font-size: 32px;
+            margin: 0 15px;
+            color: var(--brown);
+            transition: 0.3s;
+            text-shadow: 0 0 12px var(--brown-glow);
+        }
+
+        .socials a:hover {
+            transform: scale(1.3) rotate(8deg);
+            color: var(--light-brown);
+        }
+
+        /* BUTTON */
+        .back-btn {
+            margin-top: 35px;
+            padding: 12px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            background: var(--brown);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 15px var(--brown-glow);
+        }
+
+        .back-btn:hover {
+            transform: scale(1.1);
+            background: var(--dark-brown);
+            box-shadow: 0 0 30px var(--light-brown);
+        }
+
+        /* DARK MODE BUTTON */
+        .dark-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 25px;
+            background: var(--brown);
+            border: none;
+            padding: 12px 15px;
+            border-radius: 12px;
+            cursor: pointer;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .dark-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px var(--brown-glow);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- RANDOM FLOATING PARTICLES -->
+    <script>
+        for (let i = 0; i < 25; i++) {
+            let particle = document.createElement("div");
+            particle.className = "particle";
+            particle.style.left = Math.random() * window.innerWidth + "px";
+            particle.style.top = Math.random() * window.innerHeight + "px";
+            particle.style.animationDuration = (3 + Math.random() * 5) + "s";
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <!-- DARK MODE -->
+    <button class="dark-toggle" onclick="toggleDarkMode()">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <!-- CONTENT CARD -->
+    <div class="container">
+        <img src="INSTRUCTOR PIC.jpg" class="profile-img">
+
+        <h1>JESSABELLE FLORENDO ABALOS</h1>
+
+        <p>
+            Our GE ELEC instructor is a dedicated and passionate educator who makes each lesson meaningful and easy to understand. She inspires us to participate, think critically, and do our best. Her kindness, patience, and enthusiasm create a positive learning environment that motivates us every day.
+        </p>
+
+        <button class="back-btn" onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </div>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
